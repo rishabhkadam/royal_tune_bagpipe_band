@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 
-export default function FAQ() {
+export default function FAQ({ content }) {
   const [activeIndex, setActiveIndex] = useState(null);
 
-  const faqs = [
+  const defaultFaqs = [
     {
       question: "How much does it cost to hire a bagpipe band in India?",
       answer:
@@ -47,12 +47,15 @@ export default function FAQ() {
         "Yes, our academy prepares students with disciplined marching and musical training suitable for national-level and government band opportunities.",
     },
   ];
+  const faqs = content?.faqs
+    ? content.faqs.map(([question, answer]) => ({ question, answer }))
+    : defaultFaqs;
 
   return (
     <section className="py-20 bg-slate-50" id="faq">
       <div className="max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-display text-center mb-12 gold-gradient-text">
-          Frequently Asked Questions
+          {content?.faqTitle || "Frequently Asked Questions"}
         </h2>
 
         <div className="space-y-4">

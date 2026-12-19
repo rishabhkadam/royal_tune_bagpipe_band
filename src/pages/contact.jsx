@@ -9,7 +9,18 @@ import {
 import { useState } from "react";
 import { WHATSAPP_NUMBER } from "../config";
 
-export default function Contact() {
+export default function Contact({ content }) {
+  const labels = content || {
+    contactTitle: "CONNECT WITH THE ACADEMY",
+    contactText: "Have questions about our training programs or want to book the band for an upcoming royal event? Our team is ready to assist you.",
+    follow: "Follow Us",
+    formTitle: "CONTACT US",
+    fullName: "Full Name",
+    phone: "Mobile Number",
+    email: "Email",
+    message: "Your Message",
+    send: "Send Inquiry",
+  };
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -81,12 +92,11 @@ Message: ${message}`;
         {/* Left Info Section */}
         <div>
           <h2 className="font-display gold-gradient-text text-4xl mb-6">
-            CONNECT WITH THE ACADEMY
+            {labels.contactTitle}
           </h2>
 
           <p className="text-slate-300 mb-6">
-            Have questions about our training programs or want to book the band
-            for an upcoming royal event? Our team is ready to assist you.
+            {labels.contactText}
           </p>
 
           <div className="space-y-6">
@@ -113,7 +123,7 @@ Message: ${message}`;
 
           {/* Social Media Links */}
           <div className="pt-6">
-            <h3 className="text-lg font-semibold mb-3">Follow Us</h3>
+            <h3 className="text-lg font-semibold mb-3">{labels.follow}</h3>
 
             <div className="flex flex-wrap gap-4">
               {/* Instagram */}
@@ -161,7 +171,7 @@ Message: ${message}`;
         {/* Right Form Section */}
         <div className="bg-white p-8 rounded-xl text-slate-900 shadow-xl">
           <h3 className="font-display text-2xl text-royal-blue mb-6">
-            CONTACT US
+            {labels.formTitle}
           </h3>
 
           <form className="space-y-6" onSubmit={handleSubmit}>
@@ -172,7 +182,8 @@ Message: ${message}`;
               required
               type="text"
               className="w-full border p-3 rounded focus:outline-none focus:ring-2 focus:ring-primary"
-              placeholder="Full Name"
+              placeholder={labels.fullName}
+              aria-label={labels.fullName}
               autoComplete="name"
             />
 
@@ -185,7 +196,8 @@ Message: ${message}`;
               autoComplete="tel"
               required
               className="w-full border p-3 rounded focus:outline-none focus:ring-2 focus:ring-primary"
-              placeholder="Mobile Number"
+              placeholder={labels.phone}
+              aria-label={labels.phone}
             />
 
             <input
@@ -194,7 +206,8 @@ Message: ${message}`;
               onChange={handleChange}
               type="email"
               className="w-full border p-3 rounded focus:outline-none focus:ring-2 focus:ring-primary"
-              placeholder="Email"
+              placeholder={labels.email}
+              aria-label={labels.email}
               autoComplete="email"
             />
 
@@ -205,7 +218,8 @@ Message: ${message}`;
               required
               rows="4"
               className="w-full border p-3 rounded focus:outline-none focus:ring-2 focus:ring-primary"
-              placeholder="Your Message"
+              placeholder={labels.message}
+              aria-label={labels.message}
             />
 
             {/* Submit Button */}
@@ -245,7 +259,7 @@ Message: ${message}`;
                   Sending...
                 </>
               ) : (
-                "Send Inquiry"
+                labels.send
               )}
             </button>
 

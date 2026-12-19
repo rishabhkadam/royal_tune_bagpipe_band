@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from "react";
 
 const Gallery = lazy(() => import("../pages/gallery"));
 
-export default function DeferredGallery() {
+export default function DeferredGallery({ title, imageAlt }) {
   const sectionRef = useRef(null);
   const [shouldLoad, setShouldLoad] = useState(false);
 
@@ -33,7 +33,7 @@ export default function DeferredGallery() {
     <div id="gallery" ref={sectionRef} className="min-h-[430px]">
       {shouldLoad && (
         <Suspense fallback={<div className="min-h-[430px]" aria-label="Loading gallery" />}>
-          <Gallery />
+          <Gallery title={title} imageAlt={imageAlt} />
         </Suspense>
       )}
     </div>

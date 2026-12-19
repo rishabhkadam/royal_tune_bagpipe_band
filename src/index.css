@@ -23,11 +23,72 @@ code {
   background-color: #1a2b4c;
 }
 .gold-gradient-text {
-    background: linear-gradient(to bottom, #D4AF37, #B8860B);
+    background: linear-gradient(to bottom, #765800, #8A6500);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 .hero-overlay {
     background: linear-gradient(rgba(26, 43, 76, 0.85), rgba(26, 43, 76, 0.85));
+}
+
+/* Regional-script glyphs need their native system fonts and taller line boxes. */
+main[lang="hi"],
+main[lang="mr"] {
+  font-family: "Nirmala UI", "Noto Sans Devanagari", Mangal, sans-serif;
+}
+
+main[lang="pa"] {
+  font-family: "Nirmala UI", "Noto Sans Gurmukhi", Raavi, sans-serif;
+}
+
+main[lang="gu"] {
+  font-family: "Nirmala UI", "Noto Sans Gujarati", Shruti, sans-serif;
+}
+
+main[lang="ta"] {
+  font-family: "Nirmala UI", "Noto Sans Tamil", Latha, sans-serif;
+}
+
+main[lang="kn"] {
+  font-family: "Nirmala UI", "Noto Sans Kannada", Tunga, sans-serif;
+}
+
+main[lang="as"],
+main[lang="bn"] {
+  font-family: "Nirmala UI", "Noto Sans Bengali", Vrinda, sans-serif;
+}
+
+main[lang="te"] {
+  font-family: "Nirmala UI", "Noto Sans Telugu", Gautami, sans-serif;
+}
+
+main[lang="ml"] {
+  font-family: "Nirmala UI", "Noto Sans Malayalam", Kartika, sans-serif;
+}
+
+main[lang="or"] {
+  font-family: "Nirmala UI", "Noto Sans Oriya", Kalinga, sans-serif;
+}
+
+main[lang]:not([lang="en"]) .font-display {
+  font-family: inherit;
+}
+
+main[lang]:not([lang="en"]) h1,
+main[lang]:not([lang="en"]) h2,
+main[lang]:not([lang="en"]) h3,
+main[lang]:not([lang="en"]) p,
+main[lang]:not([lang="en"]) li,
+main[lang]:not([lang="en"]) button,
+main[lang]:not([lang="en"]) a {
+  line-height: 1.65;
+  overflow: visible;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+main[lang]:not([lang="en"]) .gold-gradient-text {
+  display: inline-block;
+  padding-block: 0.12em;
 }

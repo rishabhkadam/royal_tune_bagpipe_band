@@ -1,14 +1,13 @@
-export default function Testimonials() {
+export default function Testimonials({ content }) {
   return (
     <section className="py-20 bg-white" id="testimonials">
       <div className="max-w-5xl mx-auto text-center">
         <h2 className="font-display text-3xl gold-gradient-text mb-6">
-          Voices of Excellence
+          {content?.testimonialTitle || "Voices of Excellence"}
         </h2>
 
         <p className="text-xl italic mb-8 text-slate-600">
-          "The discipline and musicality brought by the Royal Bagpipe Band & Academy
-          ensemble changed the entire atmosphere of our annual convocation."
+          “{content?.testimonial || "The discipline and musicality brought by the Royal Bagpipe Band & Academy ensemble changed the entire atmosphere of our annual convocation."}”
         </p>
 
         <h3 className="font-bold text-slate-900 mb-2">

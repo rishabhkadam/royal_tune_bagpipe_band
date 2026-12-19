@@ -11,7 +11,12 @@ export default function Footer() {
           </p>
         </div>
 
-        <div className="flex gap-8 text-sm uppercase tracking-widest">
+        <div className="flex flex-wrap justify-center gap-5 text-center text-xs uppercase tracking-widest md:justify-end md:gap-8 md:text-sm">
+          <a href="/bagpipe-music-india" className="hover:text-primary">Bagpipe Music Guide</a>
+          <a href="/training" className="hover:text-primary">Bagpipe Training</a>
+          <a href="/hire-bagpiper-india" className="hover:text-primary">Book a Band</a>
+          <a href="/hire-bagpipe-band-gujarat" className="hover:text-primary">Gujarat Band Hire</a>
+          <a href="/hire-bagpipe-band-punjab" className="hover:text-primary">Punjab Band Hire</a>
           <a href="/privacy-policy" className="hover:text-primary">Privacy Policy</a>
           <a href="/terms-conditions" className="hover:text-primary">Terms</a>
         </div>

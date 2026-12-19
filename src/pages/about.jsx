@@ -12,26 +12,21 @@ function About() {
           {/* TEXT SECTION */}
           <div className="md:w-1/2">
             <p className="text-slate-600 text-lg leading-relaxed mb-6">
-              Royal Bagpipe Band & Academy is a nationally recognized
-              professional bagpipe band and training institute in India,
-              delivering royal-class performances for weddings, corporate
-              events, school annual functions, and government ceremonies across
-              the country.
+              Royal Bagpipe Band & Academy provides bagpipe band performances
+              for weddings, corporate events, school functions, and ceremonies
+              across India, as well as training for people learning the
+              instrument.
             </p>
 
             <p className="text-slate-600 text-lg leading-relaxed mb-6">
-              We specialize in providing disciplined, synchronized pipe band
-              performances that elevate the atmosphere of prestigious events.
-              Our academy also offers structured bagpipe training programs
-              designed for beginners, advanced learners, and aspirants preparing
-              for professional and government band careers.
+              Event bookings can be planned around the venue, schedule, and
+              performance requirements. Training covers beginner foundations,
+              continued practice, and ensemble skills; contact the academy to
+              discuss the available format and current batches.
             </p>
 
             <p className="text-slate-600 text-lg leading-relaxed">
-              With a strong foundation in tradition, musical excellence, and
-              marching discipline, Royal Bagpipe Band & Academy prepares skilled
-              performers for national-level opportunities while maintaining the
-              heritage and ceremonial grandeur of bagpipe music in India.
+              Learn about the instrument and its music in our <a className="font-semibold text-royal-blue underline" href="/bagpipe-music-india">bagpipe music guide</a>, or explore <a className="font-semibold text-royal-blue underline" href="/training">bagpipe training</a> and <a className="font-semibold text-royal-blue underline" href="/hire-bagpiper-india">event booking across India</a>.
             </p>
           </div>
 

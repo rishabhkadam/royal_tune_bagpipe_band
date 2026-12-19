@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { Phone, MessageCircle, CheckCircle } from "lucide-react";
+import { Phone, MessageCircle } from "lucide-react";
 import weddingImg from "../assests/wedding_entry.jpg";
 import corporateImg from "../assests/corporate_event.jpg";
 import marchingImg from "../assests/bagpipe03.jpeg";
@@ -24,6 +24,15 @@ export default function EventBooking() {
         <meta name="twitter:title" content="Hire a Bagpipe Band in India | Royal Bagpipe Academy" />
         <meta name="twitter:description" content="Book professional bagpipe performers for weddings, corporate events and ceremonies across India." />
         <meta name="twitter:image" content="https://royalbagpipeacademy.online/hero512.png" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Bagpipe band performances for events in India",
+          serviceType: "Bagpipe band performance",
+          provider: { "@id": "https://royalbagpipeacademy.online/#organization" },
+          areaServed: { "@type": "Country", name: "India" },
+          url: "https://royalbagpipeacademy.online/hire-bagpiper-india",
+        })}</script>
         <link
           rel="canonical"
           href="https://royalbagpipeacademy.online/hire-bagpiper-india"
@@ -61,28 +70,15 @@ export default function EventBooking() {
         </div>
 
         <p className="mt-6 text-yellow-400 font-semibold">
-          Packages Starting From ₹15,000*
+          Packages starting from ₹15,000
         </p>
+        <p className="mt-2 text-sm text-slate-200">Final quote depends on event location, schedule, and performance requirements.</p>
       </section>
 
-      {/* TRUST SIGNALS */}
-      <section className="py-12 bg-slate-100 text-center">
-        <div className="max-w-5xl mx-auto grid md:grid-cols-4 gap-6">
-          {[
-            "500+ Events Performed",
-            "Nationwide Service",
-            "Professional Uniformed Performers",
-            "Trusted by Schools & Corporates",
-          ].map((item, index) => (
-            <div
-              key={index}
-              className="flex items-center justify-center gap-2 "
-            >
-              <CheckCircle className="text-green-600" size={18} />
-              <span className="font-medium text-royal-blue">{item}</span>
-            </div>
-          ))}
-        </div>
+      <section className="bg-slate-100 px-5 py-10 text-center">
+        <p className="mx-auto max-w-4xl leading-relaxed text-slate-700">
+          To plan a performance, share your event date, city, venue, schedule, and preferred band size. We can then discuss availability, travel, and the setup that suits your event.
+        </p>
       </section>
 
       {/* SERVICES SECTION */}
@@ -104,15 +100,6 @@ export default function EventBooking() {
             height={720}
           />
         </div>
-      </section>
-
-      {/* TESTIMONIAL */}
-      <section id="testimonials" className="bg-[#1A2B4C] text-white py-16 text-center px-4">
-        <p className="max-w-3xl mx-auto text-xl italic mb-6">
-          "Royal Bagpipe Band transformed our wedding entrance into a grand
-          royal experience. Highly disciplined and professional team."
-        </p>
-        <p className="font-semibold">— Event Client, India</p>
       </section>
 
       {/* FINAL CTA */}
