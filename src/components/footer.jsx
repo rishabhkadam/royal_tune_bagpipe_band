@@ -17,6 +17,7 @@ export default function Footer() {
           <a href="/hire-bagpiper-india" className="hover:text-primary">Book a Band</a>
           <a href="/hire-bagpipe-band-gujarat" className="hover:text-primary">Gujarat Band Hire</a>
           <a href="/hire-bagpipe-band-punjab" className="hover:text-primary">Punjab Band Hire</a>
+          <a href="https://share.google/rRJJbDrctGM5RMNVh" target="_blank" rel="noopener noreferrer" className="hover:text-primary">Find us on Google</a>
           <a href="/privacy-policy" className="hover:text-primary">Privacy Policy</a>
           <a href="/terms-conditions" className="hover:text-primary">Terms</a>
         </div>
